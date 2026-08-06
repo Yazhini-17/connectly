@@ -4,7 +4,7 @@ services:
     runtime: node
     plan: free
     region: oregon
-    buildCommand: npm install && npm run build && npm install --prefix backend
+    buildCommand: npm install --include=dev && npm run build && npm install --prefix backend
     startCommand: node backend/server.js
     healthCheckPath: /api/health
     envVars:

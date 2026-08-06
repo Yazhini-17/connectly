@@ -4,7 +4,6 @@ services:
     runtime: node
     plan: free
     region: oregon
-    rootDir: /
     buildCommand: npm install && npm run build && npm install --prefix backend
     startCommand: node backend/server.js
     healthCheckPath: /api/health
